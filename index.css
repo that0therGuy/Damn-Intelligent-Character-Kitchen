@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Syne+Mono&display=swap');
+*{
+    font-family:'Syne Mono';
+
+}
+*{
+    margin:0;
+    padding:0;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height:100vh;
+}
+.chatdiv{
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+    width:70vw;
+    height:70vh;
+    border:2px solid black;
+    border-radius:5px;
+}
+.chattopbar{
+    width:100%;
+    display:flex;
+    border-bottom:3px dotted black;
+    flex:1;
+
+}
+.gcname{
+    height:100%;
+    width:100%;
+    font-size:30px;
+    text-align:center;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #3a3a3a;
+
+
+}
+.gcname:focus{
+    outline:none;
+}
+.chatwindow{
+    flex:5;
+
+    padding:15px;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    overflow:auto;
+}
+.chatbottombar{
+    width:100%;
+    border-top:3px dotted black;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex:1;
+
+}
+.typeinput{
+    display:flex;
+    height:70%;
+    width:98.5%;
+    gap:7px;
+
+}
+.userinput{
+    flex:4;
+    font-size:20px;
+}
+.send{
+    flex:1;
+}
+.message_div{
+    border:1px solid black;
+    border-radius:2px;
+    width:fit-content;
+    padding:10px;
+
+
+}
+.message_text{
+    text-align:left;
+}
+.author{
+
+}
